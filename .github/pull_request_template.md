@@ -1,4 +1,4 @@
-Jira: [KBX-0000](https://kpiua.atlassian.net/browse/KBX-0000)
+Issue: KBX-0000
 
 ## Summary
 - 
