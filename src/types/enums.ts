@@ -1,8 +1,7 @@
 export enum AcademicDegree {
-    None = 'None',
     CandidateOfSciences = 'CandidateOfSciences',
+    DoctorOfPhilosophy = 'DoctorOfPhilosophy',
     DoctorOfSciences = 'DoctorOfSciences',
-    PhD = 'PhD',
 }
 
 export enum ContactType {
@@ -15,10 +14,9 @@ export enum ContactType {
     ResearchGate = 'ResearchGate',
 }
 
-export enum AcademicStatus {
-    None = 'None',
-    Professor = 'Professor',
-    SeniorResearchAssociate = 'SeniorResearchAssociate',
+export enum AcademicTitle {
     AssociateProfessor = 'AssociateProfessor',
+    SeniorResearchAssociate = 'SeniorResearchAssociate',
     SeniorResearcher = 'SeniorResearcher',
+    Professor = 'Professor',
 }

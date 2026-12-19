@@ -69,10 +69,10 @@
             "None": "Не вказано",
             "CandidateOfSciences": "Кандидат наук",
             "DoctorOfSciences": "Доктор наук",
-            "PhD": "Доктор філософії"
+            "DoctorOfPhilosophy": "Доктор філософії"
         },
         "academic_status_label": "Вчене звання",
-        "academic_status": {
+        "academic_title": {
             "None": "Не вказано",
             "Professor": "Професор",
             "SeniorResearchAssociate": "Старший науковий співробітник",

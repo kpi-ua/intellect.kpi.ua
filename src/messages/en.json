@@ -69,10 +69,10 @@
             "None": "Not specified",
             "CandidateOfSciences": "Candidate of Sciences",
             "DoctorOfSciences": "Doctor of Sciences",
-            "PhD": "Doctor of Philosophy"
+            "DoctorOfPhilosophy": "Doctor of Philosophy"
         },
         "academic_status_label": "Academic Title",
-        "academic_status": {
+        "academic_title": {
             "None": "Not specified",
             "Professor": "Professor",
             "SeniorResearchAssociate": "Senior Research Associate",
