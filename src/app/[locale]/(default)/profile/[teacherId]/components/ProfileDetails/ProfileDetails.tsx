@@ -27,10 +27,10 @@ export const ProfileDetails: React.FC<Props> = ({ teacherInfo }) => {
             <div>
                 <ProfileInfoRow title={t('scientific_interests')}>{teacherInfo.scientificInterest}</ProfileInfoRow>
                 <ProfileInfoRow title={t('academic_status_label')}>
-                    {t(`academic_status.${teacherInfo.academicStatus}`)}
+                    {t(`academic_title.${teacherInfo.academicTitle ?? 'None'}`)}
                 </ProfileInfoRow>
                 <ProfileInfoRow title={t('academic_degree_label')}>
-                    {t(`academic_degree.${teacherInfo.academicDegree}`)}
+                    {t(`academic_degree.${teacherInfo.academicDegree ?? 'None'}`)}
                 </ProfileInfoRow>
             </div>
             <SectionTitle className="flex gap-1 items-center mt-8 text-primary">

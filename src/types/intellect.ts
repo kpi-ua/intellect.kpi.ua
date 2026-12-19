@@ -1,5 +1,5 @@
 import { Division, Subdivision } from './ecampus';
-import { AcademicDegree, AcademicStatus, ContactType } from './enums';
+import { AcademicDegree, AcademicTitle, ContactType } from './enums';
 
 export type Lecturer = {
     credo: string;
@@ -8,8 +8,8 @@ export type Lecturer = {
     userIdentifier: string;
     id: number;
     contactRecords: ContactRecord[] | null;
-    academicStatus: AcademicStatus;
-    academicDegree: AcademicDegree;
+    academicTitle: AcademicTitle | null;
+    academicDegree: AcademicDegree | null;
     scientificInterest: string;
     items: any[];
     field: any;
