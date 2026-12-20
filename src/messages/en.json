@@ -83,6 +83,15 @@
         "scientific_interests": "Research Interests",
         "contacts_title": "Contact Details",
         "contacts_tooltip": "Only corporate communication means are displayed",
+        "contact_type": {
+            "WorkPhone": "Work phone",
+            "Email": "E-mail",
+            "OrcidId": "Orcid ID",
+            "ScopusId": "Scopus ID",
+            "ResearchId": "Research ID",
+            "GoogleScholar": "Google Scholar",
+            "ResearchGate": "Research Gate"
+        },
         "ratings": {
             "no_data": "No data available",
             "description": "The evaluation of the professional activities of scientific and pedagogical workers is a component of the internal system for ensuring the quality of higher education and educational activities of the university.",

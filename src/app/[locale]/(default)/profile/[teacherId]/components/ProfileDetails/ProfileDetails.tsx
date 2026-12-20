@@ -46,7 +46,7 @@ export const ProfileDetails: React.FC<Props> = ({ teacherInfo }) => {
             </SectionTitle>
             {(teacherInfo.contactRecords || []).map((record, idx) => (
                 <div className="flex flex-col mt-4 xs:flex-row" key={idx}>
-                    <span className="block text-neutral-500 basis-1/4">{record.name}: </span>
+                    <span className="block text-neutral-500 basis-1/4">{t(`contact_type.${record.type}`)}: </span>
                     <span className="basis-3/4 profile-links">
                         <ContactValue record={record} />
                     </span>
