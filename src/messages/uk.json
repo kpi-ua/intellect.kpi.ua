@@ -83,6 +83,15 @@
         "scientific_interests": "Наукові інтереси",
         "contacts_title": "Контактні дані",
         "contacts_tooltip": "Відображаються лише корпоративні засоби зв'язку",
+        "contact_type": {
+            "WorkPhone": "Телефон робочий",
+            "Email": "E-mail",
+            "OrcidId": "Orcid ID",
+            "ScopusId": "Scopus ID",
+            "ResearchId": "Research ID",
+            "GoogleScholar": "Google Scholar",
+            "ResearchGate": "Research Gate"
+        },
         "ratings": {
             "no_data": "Дані відсутні",
             "description": "Оцінювання професійної діяльності науково-педагогічних працівників є складовою внутрішньої системи забезпечення якості вищої освіти та освітньої діяльності університету.",
